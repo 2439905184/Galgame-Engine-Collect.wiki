@@ -8,3 +8,8 @@
 @waittrans index=0
 @remove index=0 delete=true
 ```
+“
+jump是不进栈的，所以跳转到一个标签不接着原来的标签往下走就用jump。
+如果要跑完指令后接着触发处接着跑，就call
+callback就是一个栈，进去必须要出来，不然就堵住了
+”
