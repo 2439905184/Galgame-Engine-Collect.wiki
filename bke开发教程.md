@@ -1,4 +1,5 @@
 使用turn变换时，需要把旧图层放到背景图层下面
+
 `
 @sprite file="bg/假结局.png" index=44
 @addto index=44 target=basic_layer zorder=-1 pos=[0,0]
