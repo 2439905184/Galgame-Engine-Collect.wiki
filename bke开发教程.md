@@ -2,7 +2,7 @@
 
 ```
 @sprite file="bg/假结局.png" index=44
-@addto index=44 target=basic_layer zorder=-1 pos=[0,0]
+@addto index=44 target=basic_layer zorder=-1 pos=[0,0] //这里bg的zorder是0
 @pretrans index=0
 @trans mode="turn" index=0 time=3000 
 @waittrans index=0
