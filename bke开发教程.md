@@ -13,3 +13,4 @@ jump是不进栈的，所以跳转到一个标签不接着原来的标签往下�
 如果要跑完指令后接着触发处接着跑，就call
 callback就是一个栈，进去必须要出来，不然就堵住了
 ”
+3. [bkengine引擎使用trans导致按钮callback被锁死的解决办法](https://blog.csdn.net/weixin_43539313/article/details/119642229)
