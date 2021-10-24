@@ -1,0 +1,1 @@
+[https://www.bilibili.com/read/cv12367744]([Gal汉化入门教程]#1 基础知识部分)
